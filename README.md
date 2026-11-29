@@ -1,6 +1,6 @@
 # Packing list for a weekend trip
 
 - Passport
-- Rain jacket
+- Rain jackets
 - Phone charger
 - Walking shoes
