@@ -1,1 +1,5 @@
-# trip-packing-list
+# Packing list for a weekend trip
+
+- Passport
+- Phone charger
+- Walking shoes
